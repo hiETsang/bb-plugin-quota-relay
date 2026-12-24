@@ -1,0 +1,46 @@
+{
+  "name": "bb-plugin-quota-relay",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "handoff",
+    "quota",
+    "fallback"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Quota Relay",
+    "description": "Continue opted-in threads on the next approved provider when a usage limit stops work.",
+    "branding": {
+      "icon": "Repeat"
+    },
+    "server": "./server.ts"
+  },
+  "bbMarketplace": {
+    "category": "token-usage-and-limits"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "better-sqlite3": "^12.11.1",
+    "cron-parser": "^5.12.0",
+    "hono": "^4.13.28",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test *.test.ts",
+    "check": "tsc"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
